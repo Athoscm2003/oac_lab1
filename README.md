@@ -1,1 +1,1 @@
-# oac_lab1
+Minha parte do Laboratório 1 da disciplina Organização e Arquitetura de Computadores
